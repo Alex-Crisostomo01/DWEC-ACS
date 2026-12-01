@@ -1,0 +1,7 @@
+{
+    "Peticiones" : [
+        {"id":1 , "nombre": "Grison" , "descripcion": "Deberian de mejorar la interfaz" , "likes" : 0},
+        {"id" :2 , "nombre": "Aguman" , "descripcion": "Añadir todas las generaciones" , "likes" : 0 },
+        {"id" :3 , "nombre": "Cleontropico", "descripcion": "Añadir todos los tipos " , "likes" : 0 }
+    ]
+}

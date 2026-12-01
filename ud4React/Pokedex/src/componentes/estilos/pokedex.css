@@ -1,0 +1,89 @@
+/* Rejilla: cuantas columnas quepan, de mínimo 160px cada una */
+.pokedex {
+  list-style: none;
+  padding: 24px;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+/* Cada carta es una mini pantalla */
+.carta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background: linear-gradient(160deg, #10303d, var(--pantalla));
+  border: 1px solid var(--neon);
+  color: #fff;
+  font-family: "Orbitron", sans-serif;
+  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.carta:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 0 20px var(--neon);
+}
+
+.carta img {
+  width: 96px;
+  height: 96px;
+  image-rendering: pixelated; /* los sprites antiguos se ven nítidos, sin difuminar */
+  filter: drop-shadow(0 0 6px var(--neon));
+}
+
+.numero {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 0.75rem;
+  color: var(--neon);
+  opacity: 0.7;
+}
+
+.carta h3 {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Etiquetas de tipo */
+.tipo {
+  display: inline-block;
+  margin: 2px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  color: #fff;
+  background: #777; /* color por defecto */
+}
+
+.tipo.fire     { background: #f08030; }
+.tipo.water    { background: #6890f0; }
+.tipo.grass    { background: #78c850; }
+.tipo.electric { background: #f8d030; color: #222; }
+.tipo.ice      { background: #98d8d8; color: #222; }
+.tipo.fighting { background: #c03028; }
+.tipo.poison   { background: #a040a0; }
+.tipo.ground   { background: #e0c068; color: #222; }
+.tipo.flying   { background: #a890f0; }
+.tipo.psychic  { background: #f85888; }
+.tipo.bug      { background: #a8b820; }
+.tipo.rock     { background: #b8a038; }
+.tipo.ghost    { background: #705898; }
+.tipo.dragon   { background: #7038f8; }
+.tipo.dark     { background: #705848; }
+.tipo.steel    { background: #b8b8d0; color: #222; }
+.tipo.fairy    { background: #ee99ac; color: #222; }
+.tipo.normal   { background: #a8a878; }
+
+/* Fondo oscuro de la página para que brille el neón */
+body {
+  margin: 0;
+  background: #050d12;
+}
