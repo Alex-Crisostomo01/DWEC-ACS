@@ -51,13 +51,9 @@ function SobreMi(){
 
                 <h2>Tecnologías</h2>
                 <ul className="etiquetas">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React</li>
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>Git</li>
+                    {tecnologias.map((tech) =>(
+                        <li key={tech.id}>{tech.nombre}</li>
+                    ))} 
                 </ul>
 
               <section className="aficiones-section">
