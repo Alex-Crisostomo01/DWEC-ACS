@@ -1,0 +1,78 @@
+/* El div es la carcasa roja de la Pokédex */
+.contacto {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 24px;
+  background: linear-gradient(135deg, var(--rojo), var(--rojo-oscuro));
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.3);
+  font-family: "Orbitron", sans-serif;
+}
+
+/* El ul es la pantalla oscura de dentro */
+.contacto ul {
+  list-style: none;
+  margin: 0;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  background-color: var(--pantalla);
+  background-image: repeating-linear-gradient(
+    0deg, transparent 0 3px, rgba(0, 240, 255, 0.05) 3px 4px
+  );
+  border: 3px solid #222;
+  border-radius: 12px;
+}
+
+/* Cada li es un mensaje con una esquina cortada */
+.contacto li {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: rgba(0, 240, 255, 0.06);
+  border-left: 4px solid var(--neon);
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.contacto li:hover {
+  background: rgba(0, 240, 255, 0.15);
+  transform: translateX(4px);
+}
+
+/* El nombre */
+.contacto strong {
+  color: var(--neon);
+  text-transform: uppercase;
+  text-shadow: 0 0 8px var(--neon);
+}
+
+/* La descripción */
+.contacto p {
+  margin: 0;
+  color: #cfefff;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  flex-grow: 1;   /* deja los botones alineados abajo */
+}
+
+/* El botón de likes: una luz verde */
+.contacto button {
+  align-self: flex-end;
+  padding: 6px 14px;
+  background: transparent;
+  color: #39ff14;
+  border: 2px solid #39ff14;
+  border-radius: 6px;
+  font-family: inherit;   /* los botones no heredan la fuente solos */
+  font-weight: bold;
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.2s;
+}
+
+.contacto button:hover {
+  background: rgba(57, 255, 20, 0.15);
+  box-shadow: 0 0 12px #39ff14;
+}

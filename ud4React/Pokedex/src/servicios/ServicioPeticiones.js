@@ -22,6 +22,7 @@ class ServicioAficiones {
   delete(id) {
     return http.delete(`/Peticiones/${id}`);
   }
+  
 }
 
 export default new ServicioAficiones();
