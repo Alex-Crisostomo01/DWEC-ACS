@@ -11,6 +11,7 @@ function Menu (){
         <li><Link to="/">Inicio</Link></li>
         <li><Link to="/sobre-mi">Sobre mí</Link></li>
         <li><Link to="/contacto">Contacto</Link></li>
+        <li><Link to="/admin">Admin</Link></li>
         
       </ul>
     </nav>

@@ -7,6 +7,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Inicio from "./componentes/Inicio";
 import SobreMi from "./componentes/SobreMi";
 import Tarea from "./componentes/Tarea";
+import Admin from "./componentes/Admin";
 // import ListaTareas from './componente/ListaTareas';
 
 function App() {
@@ -58,6 +59,7 @@ function App() {
             <Route path="/sobre-mi" element={<SobreMi/>}/>
             <Route path="/contacto" element={<Contacto/>}/>
             <Route path="/tarea/:id" element={<Tarea tareas ={tareas}/>}/>
+            <Route path="/admin" element={<Admin tareas={tareas} setTareas={setTareas}/>}/>
 
         </Routes>
       
